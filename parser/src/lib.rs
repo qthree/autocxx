@@ -22,6 +22,7 @@ mod multi_bindings;
 mod path;
 mod stable_hash;
 mod subclass_attrs;
+mod defines;
 
 pub use borrow_source::BorrowSource;
 pub use callback_request::{CallbackRequest, CallbackScope};
@@ -30,6 +31,7 @@ pub use config::{
     ConfigHash, DirectiveList, ExternCppType, IncludeCppConfig, RustFun, Subclass,
     ThrowsDesignation, UnmatchedDirective, UnsafePolicy,
 };
+pub use defines::Defines;
 pub use derives::DeriveMap;
 pub use directives::{CALLBACK, EXCEPTION, ITERABLE, MOVABLE, RETURNS_BORROW_FROM};
 pub use enum_style::EnumStyle;
